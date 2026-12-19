@@ -142,7 +142,7 @@ h.Position = UDim2.new(0, 5, 0, -2)
 h.Rotation = 0
 h.Size = UDim2.new(0, 20, 0, 20)
 h.ZIndex = 2
-h.Image = "https://www.roblox.com/Thumbs/Asset.ashx?width=420&height=420&assetId=131276898160614"
+h.Image = "https://www.roblox.com/Thumbs/Asset.ashx?width=420&height=420&assetId=79497477420812"
 
 i.Name = "Base"
 i.Parent = g
